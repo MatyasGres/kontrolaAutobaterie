@@ -24,7 +24,7 @@ public class HelloController {
 
     @FXML
     void OnBtnSpocitej(ActionEvent event) {
-
+        lblvnitrniodpor.setText("zatím nic\r\n ale ohmuv zakon je R = R * I");
     }
 
 }
